@@ -1,20 +1,20 @@
-# 🎓 Student Performance Predictor
+ Student Performance Predictor
 
-## 📌 Project Description
+ Project Description
 This project uses Machine Learning to predict student marks based on study hours and attendance.
 
-## 🚀 Technologies Used
+ Technologies Used
 - Python
 - Pandas
 - Scikit-learn
 - Matplotlib
 
-## ⚙️ How It Works
+ How It Works
 - The model is trained using Linear Regression
 - It learns from past student data
 - Predicts marks for new inputs
 
-## ▶️ How to Run
+ How to Run
 1. Install required libraries:
    pip install pandas scikit-learn matplotlib
 
@@ -25,11 +25,7 @@ This project uses Machine Learning to predict student marks based on study hours
    - Study hours
    - Attendance
 
-## 📊 Output
+ Output
 - Predicted marks
 - Graph showing Hours vs Marks
 
-## 💡 Future Improvements
-- Add GUI interface
-- Use larger dataset
-- Improve prediction accuracy
