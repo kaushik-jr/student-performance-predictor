@@ -28,4 +28,5 @@ This project uses Machine Learning to predict student marks based on study hours
  Output
 - Predicted marks
 - Graph showing Hours vs Marks
+![Output](output.png)
 
